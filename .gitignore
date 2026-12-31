@@ -27,3 +27,22 @@ dist-ssr
 
 # Vite cache
 .vite/
+
+# Next.js
+/.next/
+/out/
+next-env.d.ts
+
+# Environment files
+.env*
+
+# TypeScript
+*.tsbuildinfo
+
+# Vercel
+.vercel
+
+# Testing
+/coverage
+/e2e/test-results/
+/e2e/playwright-report/
