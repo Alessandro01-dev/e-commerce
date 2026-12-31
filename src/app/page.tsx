@@ -16,7 +16,7 @@ export default async function HomePage() {
   ]);
 
   return (
-    <main className="container py-5">
+    <div className="py-4">
       <h1 className="mb-3">E-Commerce</h1>
       <p className="text-body-secondary">
         Foundation check: the database is connected.
@@ -28,6 +28,6 @@ export default async function HomePage() {
         <li>{sellers} sellers</li>
         <li>{reviews} reviews</li>
       </ul>
-    </main>
+    </div>
   );
 }
